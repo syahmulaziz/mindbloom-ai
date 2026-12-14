@@ -1,0 +1,19 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+**/secrets.json
+**/appsettings.Local.json
+
+# Android local configuration
+**/local.properties
+
+# Build outputs
+**/bin/
+**/obj/
+**/.gradle/
+**/build/
+
+# IDE files
+.idea/
+.vscode/

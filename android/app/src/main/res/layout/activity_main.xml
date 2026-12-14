@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Author: Syahmul
+    Purpose: Initial welcome screen.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/mindbloom_background">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        style="@style/MindBloomTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_title" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/welcome_subtitle" />
+
+    <Button
+        android:id="@+id/btnGetStarted"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_marginTop="24dp"
+        android:text="@string/check_backend" />
+
+    <Button
+        android:id="@+id/btnOpenRegistration"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_marginTop="16dp"
+        android:text="@string/open_registration" />
+
+    <Button
+        android:id="@+id/btnOpenLogin"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_marginTop="16dp"
+        android:text="@string/login_open" />
+
+    <TextView
+        android:id="@+id/tvBackendStatus"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/backend_checking"
+        android:visibility="gone" />
+
+</LinearLayout>

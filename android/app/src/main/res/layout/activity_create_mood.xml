@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/mindbloom_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Screen title -->
+        <TextView
+            style="@style/MindBloomTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mood_create_title" />
+
+        <TextView
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/mood_create_subtitle" />
+
+        <!-- Mood selection -->
+        <TextView
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/mood_select_label" />
+
+        <Spinner
+            android:id="@+id/spinnerMood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/mood_options" />
+
+        <!-- Stress level -->
+        <TextView
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/mood_stress_label" />
+
+        <TextView
+            android:id="@+id/tvStressValue"
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <SeekBar
+            android:id="@+id/seekStress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="10"
+            android:min="1"
+            android:progress="5" />
+
+        <!-- Energy level -->
+        <TextView
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/mood_energy_label" />
+
+        <TextView
+            android:id="@+id/tvEnergyValue"
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <SeekBar
+            android:id="@+id/seekEnergy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="10"
+            android:min="1"
+            android:progress="5" />
+
+        <!-- Optional reflection -->
+        <EditText
+            android:id="@+id/etMoodNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:hint="@string/mood_reflection_hint"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:maxLength="1000"
+            android:gravity="top" />
+
+        <!-- Save button -->
+        <Button
+            android:id="@+id/btnSaveMood"
+            style="@style/MindBloomPrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_marginTop="24dp"
+            android:text="@string/mood_save_button" />
+
+
+        <!-- Display progress while saving -->
+        <ProgressBar
+            android:id="@+id/progressSaveMood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
+
+        <!-- Display save feedback -->
+        <TextView
+            android:id="@+id/tvSaveStatus"
+            style="@style/MindBloomSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
+
+
+    </LinearLayout>
+</ScrollView>

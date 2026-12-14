@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="MindBloomTitle">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/mindbloom_primary</item>
+    </style>
+
+    <style name="MindBloomSubtitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/mindbloom_text_secondary</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="MindBloomPrimaryButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/mindbloom_white</item>
+    </style>
+
+</resources>

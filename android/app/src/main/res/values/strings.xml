@@ -1,0 +1,124 @@
+<resources>
+    <!-- Author: Syahmul -->
+    <!-- MindBloom application strings -->
+
+    <string name="app_name">MindBloom AI</string>
+    <string name="welcome_title">MindBloom AI</string>
+    <string name="welcome_subtitle">Your Personal Wellness Companion</string>
+    <string name="get_started">Get Started</string>
+    <string name="welcome_message">Welcome to MindBloom AI!</string>
+
+    <!-- Backend connection status -->
+    <string name="check_backend">Check Backend Connection</string>
+    <string name="backend_checking">Checking backend connection…</string>
+    <string name="backend_connected">Backend connected successfully!</string>
+    <string name="backend_failed">Unable to connect to backend.</string>
+    <string name="backend_details">Status: %1$s | Application: %2$s | Version: %3$s</string>
+
+    <!--Navigation-->
+    <string name="open_registration">Create an Account</string>
+
+    <!-- Registration screen -->
+    <string name="register_title">Create Your Account</string>
+    <string name="register_subtitle">Start your wellness journey with MindBloom</string>
+    <string name="register_name_hint">Display Name</string>
+    <string name="register_email_hint">Email Address</string>
+    <string name="register_password_hint">Password (minimum 5 characters)</string>
+    <string name="register_button">Create Account</string>
+    <string name="register_loading">Creating your account…</string>
+    <string name="register_success">Account created successfully!</string>
+    <string name="register_failed">Registration failed. Please try again.</string>
+    <string name="register_invalid_input">Please enter a valid name, email and password.</string>
+    <string name="register_duplicate">An account with this email already exists.</string>
+    <string name="register_open">Register New Account</string>
+    <string name="register_back">Back</string>
+
+    <!-- Login screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue your wellness journey</string>
+    <string name="login_email_hint">Email Address</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_loading">Signing in…</string>
+    <string name="login_invalid_input">Please enter a valid email and password.</string>
+    <string name="login_invalid_credentials">Incorrect email or password.</string>
+    <string name="login_failed">Unable to sign in. Please try again.</string>
+    <string name="login_success">Welcome back, %1$s!</string>
+    <string name="login_profile">Authenticated as: %1$s (%2$s)</string>
+    <string name="login_open">Already have an account? Sign In</string>
+    <string name="login_back">Back</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">My Wellness Dashboard</string>
+    <string name="dashboard_loading">Loading your profile…</string>
+    <string name="dashboard_welcome">Welcome, %1$s!</string>
+    <string name="dashboard_email">Signed in as %1$s</string>
+    <string name="dashboard_session_expired">Session expired. Please sign in again.</string>
+    <string name="dashboard_load_failed">Unable to load your profile.</string>
+    <string name="dashboard_logout">Log Out</string>
+
+    <!-- Mood history -->
+    <string name="mood_history_title">My Mood History</string>
+    <string name="mood_history_subtitle">Your personal wellness journey</string>
+    <string name="mood_loading">Loading mood history…</string>
+    <string name="mood_empty">No mood records yet.</string>
+    <string name="mood_error">Unable to load mood history.</string>
+    <string name="mood_refresh">Refresh</string>
+    <string name="mood_stress">Stress: %1$d/10</string>
+    <string name="mood_energy">Energy: %1$d/10</string>
+    <string name="mood_no_notes">No reflection added</string>
+    <string name="mood_session_expired">Session expired. Please sign in again.</string>
+    <string name="mood_history_open">View Mood History</string>
+
+    <!-- Create MoodLog -->
+    <string name="mood_create_title">How are you feeling today?</string>
+    <string name="mood_create_subtitle">Take a moment to check in with yourself.</string>
+    <string name="mood_select_label">Your mood</string>
+    <string name="mood_stress_label">Stress level</string>
+    <string name="mood_energy_label">Energy level</string>
+    <string name="mood_reflection_hint">What is on your mind? (optional)</string>
+    <string name="mood_save_button">Save Mood Entry</string>
+    <string name="mood_create_open">Add Mood Entry</string>
+    <string name="mood_value_format">%1$d/10</string>
+
+    <!-- Mood options -->
+    <string-array name="mood_options">
+        <item>Happy</item>
+        <item>Calm</item>
+        <item>Neutral</item>
+        <item>Sad</item>
+        <item>Anxious</item>
+        <item>Stressed</item>
+    </string-array>
+
+    <!-- Create MoodLog feedback -->
+    <string name="mood_saving">Saving your mood entry…</string>
+    <string name="mood_save_success">Mood entry saved successfully!</string>
+    <string name="mood_save_failed">Unable to save mood entry. Please try again.</string>
+    <string name="mood_invalid_values">Stress and energy must be between 1 and 10.</string>
+    <string name="mood_save_unauthorized">Your session has expired. Please sign in again.</string>
+    <string name="mood_save_server_error">The server could not save your mood entry.</string>
+
+    <!-- Edit MoodLog -->
+    <string name="mood_edit_button">Edit</string>
+    <string name="mood_edit_title">Edit Mood Entry</string>
+    <string name="mood_edit_subtitle">Update your wellness reflection</string>
+    <string name="mood_edit_save">Save Changes</string>
+    <string name="mood_edit_loading">Loading mood entry…</string>
+    <string name="mood_edit_saving">Saving changes…</string>
+    <string name="mood_edit_failed">Unable to update mood entry.</string>
+    <string name="mood_edit_not_found">Mood entry not found.</string>
+    <string name="mood_edit_success">Mood entry updated successfully!</string>
+    <string name="mood_edit_cancel">Cancel</string>
+
+    <!-- Delete MoodLog -->
+    <string name="mood_delete_button">Delete</string>
+    <string name="mood_delete_title">Delete Mood Entry?</string>
+    <string name="mood_delete_message">Are you sure you want to permanently delete this mood entry? This action cannot be undone.</string>
+    <string name="mood_delete_confirm">Delete</string>
+    <string name="mood_delete_cancel">Cancel</string>
+    <string name="mood_delete_success">Mood entry deleted successfully.</string>
+    <string name="mood_delete_failed">Unable to delete mood entry.</string>
+    <string name="mood_delete_not_found">Mood entry not found.</string>
+    <string name="mood_delete_network_error">Connection interrupted. Refresh your history before trying again.</string>
+</resources>

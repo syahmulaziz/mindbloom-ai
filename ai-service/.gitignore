@@ -1,0 +1,23 @@
+# Python
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/secrets.json
+
+# Android
+**/local.properties
+**/.gradle/
+**/build/
+
+# .NET
+**/bin/
+**/obj/
+
+# Local IDE state
+.idea/

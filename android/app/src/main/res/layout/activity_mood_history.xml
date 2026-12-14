@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/mindbloom_background">
+
+    <!-- Screen title -->
+    <TextView
+        style="@style/MindBloomTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/mood_history_title" />
+
+    <TextView
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/mood_history_subtitle" />
+
+    <!-- Loading indicator -->
+    <ProgressBar
+        android:id="@+id/progressMoods"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:visibility="gone" />
+
+    <!-- Empty state or error message -->
+    <TextView
+        android:id="@+id/tvMoodStatus"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/mood_loading"
+        android:visibility="gone" />
+
+    <!-- Scrollable mood history -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerMoods"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false" />
+
+    <Button
+        android:id="@+id/btnAddMood"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_width="match_parent"
+        android:text="@string/mood_create_open" />
+
+    <Button
+        android:id="@+id/btnRefreshMoods"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_width="match_parent"
+        android:text="@string/mood_refresh" />
+
+</LinearLayout>

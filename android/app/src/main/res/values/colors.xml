@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mindbloom_primary">#7B4BB7</color>
+    <color name="mindbloom_primary_dark">#59358A</color>
+    <color name="mindbloom_background">#F8F5FC</color>
+    <color name="mindbloom_text">#292334</color>
+    <color name="mindbloom_text_secondary">#625B70</color>
+    <color name="mindbloom_white">#FFFFFF</color>
+</resources>

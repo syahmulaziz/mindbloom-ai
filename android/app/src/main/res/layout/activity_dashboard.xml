@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Author: Syahmul
+    Purpose: Authenticated dashboard.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/mindbloom_background">
+
+    <TextView
+        style="@style/MindBloomTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dashboard_title" />
+
+    <ProgressBar
+        android:id="@+id/progressDashboard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/dashboard_loading" />
+
+    <TextView
+        android:id="@+id/tvEmail"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" />
+
+    <!-- Open the authenticated mood history screen -->
+    <Button
+        android:id="@+id/btnMoodHistory"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_marginTop="24dp"
+        android:text="@string/mood_history_open" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_marginTop="32dp"
+        android:text="@string/dashboard_logout" />
+
+</LinearLayout>

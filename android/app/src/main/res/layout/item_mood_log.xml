@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="8dp"
+    android:background="@color/mindbloom_white">
+
+    <!-- Mood name -->
+    <TextView
+        android:id="@+id/tvMoodName"
+        style="@style/MindBloomTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Stress level -->
+    <TextView
+        android:id="@+id/tvStress"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <!-- Energy level -->
+    <TextView
+        android:id="@+id/tvEnergy"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Reflection -->
+    <TextView
+        android:id="@+id/tvNotes"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <!-- Recorded date -->
+    <TextView
+        android:id="@+id/tvLoggedAt"
+        style="@style/MindBloomSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <!-- Edit this mood entry -->
+    <Button
+        android:id="@+id/btnEditMood"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/mood_edit_button" />
+
+
+    <!-- Delete this mood entry -->
+    <Button
+        android:id="@+id/btnDeleteMood"
+        style="@style/MindBloomPrimaryButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/mood_delete_button" />
+
+
+</LinearLayout>
